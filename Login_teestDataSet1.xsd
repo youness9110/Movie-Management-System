@@ -1,0 +1,292 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="Login_teestDataSet1" targetNamespace="http://tempuri.org/Login_teestDataSet1.xsd" xmlns:mstns="http://tempuri.org/Login_teestDataSet1.xsd" xmlns="http://tempuri.org/Login_teestDataSet1.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="Login_teestConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="Login_teestConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.WindowsFormsApp393.Properties.Settings.GlobalReference.Default.Login_teestConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="Action_MoviesTableAdapter" GeneratorDataComponentClassName="Action_MoviesTableAdapter" Name="Action_Movies" UserDataComponentName="Action_MoviesTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="Login_teestConnectionString (Settings)" DbObjectType="Unknown" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT Fury, [The Beekeeper], [John Wick], [King Kong], Lucy, [The Meg], Extraction, [The Gray Man] FROM dbo.Action_M</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Fury" DataSetColumn="Fury" />
+              <Mapping SourceColumn="The Beekeeper" DataSetColumn="The Beekeeper" />
+              <Mapping SourceColumn="John Wick" DataSetColumn="John Wick" />
+              <Mapping SourceColumn="King Kong" DataSetColumn="King Kong" />
+              <Mapping SourceColumn="Lucy" DataSetColumn="Lucy" />
+              <Mapping SourceColumn="The Meg" DataSetColumn="The Meg" />
+              <Mapping SourceColumn="Extraction" DataSetColumn="Extraction" />
+              <Mapping SourceColumn="The Gray Man" DataSetColumn="The Gray Man" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="Comedy_MoviesTableAdapter" GeneratorDataComponentClassName="Comedy_MoviesTableAdapter" Name="Comedy_Movies" UserDataComponentName="Comedy_MoviesTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="Login_teestConnectionString (Settings)" DbObjectType="Unknown" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT [The Family Plan], [Grown Up], Upgraded, [Free Guy], [Orion and the Dark], [The Gentlemen], [War Dogs], Luck, Baywatch, Migration FROM dbo.Comedy_M</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="The Family Plan" DataSetColumn="The Family Plan" />
+              <Mapping SourceColumn="Grown Up" DataSetColumn="Grown Up" />
+              <Mapping SourceColumn="Upgraded" DataSetColumn="Upgraded" />
+              <Mapping SourceColumn="Free Guy" DataSetColumn="Free Guy" />
+              <Mapping SourceColumn="Orion and the Dark" DataSetColumn="Orion and the Dark" />
+              <Mapping SourceColumn="The Gentlemen" DataSetColumn="The Gentlemen" />
+              <Mapping SourceColumn="War Dogs" DataSetColumn="War Dogs" />
+              <Mapping SourceColumn="Luck" DataSetColumn="Luck" />
+              <Mapping SourceColumn="Baywatch" DataSetColumn="Baywatch" />
+              <Mapping SourceColumn="Migration" DataSetColumn="Migration" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="Horror_MoviesTableAdapter" GeneratorDataComponentClassName="Horror_MoviesTableAdapter" Name="Horror_Movies" UserDataComponentName="Horror_MoviesTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="Login_teestConnectionString (Settings)" DbObjectType="Unknown" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT [The Gift], Annabelle, [The Visit], Clown, [World War Z], It, [The Conjuring], Insidious FROM dbo.Horror_M</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="The Gift" DataSetColumn="The Gift" />
+              <Mapping SourceColumn="Annabelle" DataSetColumn="Annabelle" />
+              <Mapping SourceColumn="The Visit" DataSetColumn="The Visit" />
+              <Mapping SourceColumn="Clown" DataSetColumn="Clown" />
+              <Mapping SourceColumn="World War Z" DataSetColumn="World War Z" />
+              <Mapping SourceColumn="It" DataSetColumn="It" />
+              <Mapping SourceColumn="The Conjuring" DataSetColumn="The Conjuring" />
+              <Mapping SourceColumn="Insidious" DataSetColumn="Insidious" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="Login_teestDataSet1" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="Login_teestDataSet1" msprop:EnableTableAdapterManager="True" msprop:Generator_DataSetName="Login_teestDataSet1">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Action_Movies" msprop:Generator_RowClassName="Action_MoviesRow" msprop:Generator_RowEvHandlerName="Action_MoviesRowChangeEventHandler" msprop:Generator_RowDeletedName="Action_MoviesRowDeleted" msprop:Generator_RowDeletingName="Action_MoviesRowDeleting" msprop:Generator_RowEvArgName="Action_MoviesRowChangeEvent" msprop:Generator_TablePropName="Action_Movies" msprop:Generator_RowChangedName="Action_MoviesRowChanged" msprop:Generator_UserTableName="Action_Movies" msprop:Generator_RowChangingName="Action_MoviesRowChanging" msprop:Generator_TableClassName="Action_MoviesDataTable" msprop:Generator_TableVarName="tableAction_Movies">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Fury" msprop:Generator_UserColumnName="Fury" msprop:Generator_ColumnPropNameInTable="FuryColumn" msprop:Generator_ColumnPropNameInRow="Fury" msprop:Generator_ColumnVarNameInTable="columnFury">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="The_x0020_Beekeeper" msprop:Generator_UserColumnName="The Beekeeper" msprop:Generator_ColumnPropNameInTable="The_BeekeeperColumn" msprop:Generator_ColumnPropNameInRow="The_Beekeeper" msprop:Generator_ColumnVarNameInTable="columnThe_Beekeeper">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="John_x0020_Wick" msprop:Generator_UserColumnName="John Wick" msprop:Generator_ColumnPropNameInTable="John_WickColumn" msprop:Generator_ColumnPropNameInRow="John_Wick" msprop:Generator_ColumnVarNameInTable="columnJohn_Wick">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="King_x0020_Kong" msprop:Generator_UserColumnName="King Kong" msprop:Generator_ColumnPropNameInTable="King_KongColumn" msprop:Generator_ColumnPropNameInRow="King_Kong" msprop:Generator_ColumnVarNameInTable="columnKing_Kong">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Lucy" msprop:Generator_UserColumnName="Lucy" msprop:Generator_ColumnPropNameInTable="LucyColumn" msprop:Generator_ColumnPropNameInRow="Lucy" msprop:Generator_ColumnVarNameInTable="columnLucy">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="The_x0020_Meg" msprop:Generator_UserColumnName="The Meg" msprop:Generator_ColumnPropNameInTable="The_MegColumn" msprop:Generator_ColumnPropNameInRow="The_Meg" msprop:Generator_ColumnVarNameInTable="columnThe_Meg">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Extraction" msprop:Generator_UserColumnName="Extraction" msprop:Generator_ColumnPropNameInTable="ExtractionColumn" msprop:Generator_ColumnPropNameInRow="Extraction" msprop:Generator_ColumnVarNameInTable="columnExtraction">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="The_x0020_Gray_x0020_Man" msprop:Generator_UserColumnName="The Gray Man" msprop:Generator_ColumnPropNameInTable="The_Gray_ManColumn" msprop:Generator_ColumnPropNameInRow="The_Gray_Man" msprop:Generator_ColumnVarNameInTable="columnThe_Gray_Man">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Comedy_Movies" msprop:Generator_RowClassName="Comedy_MoviesRow" msprop:Generator_RowEvHandlerName="Comedy_MoviesRowChangeEventHandler" msprop:Generator_RowDeletedName="Comedy_MoviesRowDeleted" msprop:Generator_RowDeletingName="Comedy_MoviesRowDeleting" msprop:Generator_RowEvArgName="Comedy_MoviesRowChangeEvent" msprop:Generator_TablePropName="Comedy_Movies" msprop:Generator_RowChangedName="Comedy_MoviesRowChanged" msprop:Generator_UserTableName="Comedy_Movies" msprop:Generator_RowChangingName="Comedy_MoviesRowChanging" msprop:Generator_TableClassName="Comedy_MoviesDataTable" msprop:Generator_TableVarName="tableComedy_Movies">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="The_x0020_Family_x0020_Plan" msprop:Generator_UserColumnName="The Family Plan" msprop:Generator_ColumnPropNameInTable="The_Family_PlanColumn" msprop:Generator_ColumnPropNameInRow="The_Family_Plan" msprop:Generator_ColumnVarNameInTable="columnThe_Family_Plan">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Grown_x0020_Up" msprop:Generator_UserColumnName="Grown Up" msprop:Generator_ColumnPropNameInTable="Grown_UpColumn" msprop:Generator_ColumnPropNameInRow="Grown_Up" msprop:Generator_ColumnVarNameInTable="columnGrown_Up">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Upgraded" msprop:Generator_UserColumnName="Upgraded" msprop:Generator_ColumnPropNameInTable="UpgradedColumn" msprop:Generator_ColumnPropNameInRow="Upgraded" msprop:Generator_ColumnVarNameInTable="columnUpgraded">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Free_x0020_Guy" msprop:Generator_UserColumnName="Free Guy" msprop:Generator_ColumnPropNameInTable="Free_GuyColumn" msprop:Generator_ColumnPropNameInRow="Free_Guy" msprop:Generator_ColumnVarNameInTable="columnFree_Guy">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Orion_x0020_and_x0020_the_x0020_Dark" msprop:Generator_UserColumnName="Orion and the Dark" msprop:Generator_ColumnPropNameInTable="Orion_and_the_DarkColumn" msprop:Generator_ColumnPropNameInRow="Orion_and_the_Dark" msprop:Generator_ColumnVarNameInTable="columnOrion_and_the_Dark">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="The_x0020_Gentlemen" msprop:Generator_UserColumnName="The Gentlemen" msprop:Generator_ColumnPropNameInTable="The_GentlemenColumn" msprop:Generator_ColumnPropNameInRow="The_Gentlemen" msprop:Generator_ColumnVarNameInTable="columnThe_Gentlemen">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="War_x0020_Dogs" msprop:Generator_UserColumnName="War Dogs" msprop:Generator_ColumnPropNameInTable="War_DogsColumn" msprop:Generator_ColumnPropNameInRow="War_Dogs" msprop:Generator_ColumnVarNameInTable="columnWar_Dogs">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Luck" msprop:Generator_UserColumnName="Luck" msprop:Generator_ColumnPropNameInTable="LuckColumn" msprop:Generator_ColumnPropNameInRow="Luck" msprop:Generator_ColumnVarNameInTable="columnLuck">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Baywatch" msprop:Generator_UserColumnName="Baywatch" msprop:Generator_ColumnPropNameInTable="BaywatchColumn" msprop:Generator_ColumnPropNameInRow="Baywatch" msprop:Generator_ColumnVarNameInTable="columnBaywatch">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Migration" msprop:Generator_UserColumnName="Migration" msprop:Generator_ColumnPropNameInTable="MigrationColumn" msprop:Generator_ColumnPropNameInRow="Migration" msprop:Generator_ColumnVarNameInTable="columnMigration">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Horror_Movies" msprop:Generator_RowClassName="Horror_MoviesRow" msprop:Generator_RowEvHandlerName="Horror_MoviesRowChangeEventHandler" msprop:Generator_RowDeletedName="Horror_MoviesRowDeleted" msprop:Generator_RowDeletingName="Horror_MoviesRowDeleting" msprop:Generator_RowEvArgName="Horror_MoviesRowChangeEvent" msprop:Generator_TablePropName="Horror_Movies" msprop:Generator_RowChangedName="Horror_MoviesRowChanged" msprop:Generator_UserTableName="Horror_Movies" msprop:Generator_RowChangingName="Horror_MoviesRowChanging" msprop:Generator_TableClassName="Horror_MoviesDataTable" msprop:Generator_TableVarName="tableHorror_Movies">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="The_x0020_Gift" msprop:Generator_UserColumnName="The Gift" msprop:Generator_ColumnPropNameInTable="The_GiftColumn" msprop:Generator_ColumnPropNameInRow="The_Gift" msprop:Generator_ColumnVarNameInTable="columnThe_Gift">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Annabelle" msprop:Generator_UserColumnName="Annabelle" msprop:Generator_ColumnPropNameInTable="AnnabelleColumn" msprop:Generator_ColumnPropNameInRow="Annabelle" msprop:Generator_ColumnVarNameInTable="columnAnnabelle">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="The_x0020_Visit" msprop:Generator_UserColumnName="The Visit" msprop:Generator_ColumnPropNameInTable="The_VisitColumn" msprop:Generator_ColumnPropNameInRow="The_Visit" msprop:Generator_ColumnVarNameInTable="columnThe_Visit">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Clown" msprop:Generator_UserColumnName="Clown" msprop:Generator_ColumnPropNameInTable="ClownColumn" msprop:Generator_ColumnPropNameInRow="Clown" msprop:Generator_ColumnVarNameInTable="columnClown">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="World_x0020_War_x0020_Z" msprop:Generator_UserColumnName="World War Z" msprop:Generator_ColumnPropNameInTable="World_War_ZColumn" msprop:Generator_ColumnPropNameInRow="World_War_Z" msprop:Generator_ColumnVarNameInTable="columnWorld_War_Z">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="It" msprop:Generator_UserColumnName="It" msprop:Generator_ColumnPropNameInTable="ItColumn" msprop:Generator_ColumnPropNameInRow="It" msprop:Generator_ColumnVarNameInTable="columnIt">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="The_x0020_Conjuring" msprop:Generator_UserColumnName="The Conjuring" msprop:Generator_ColumnPropNameInTable="The_ConjuringColumn" msprop:Generator_ColumnPropNameInRow="The_Conjuring" msprop:Generator_ColumnVarNameInTable="columnThe_Conjuring">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Insidious" msprop:Generator_UserColumnName="Insidious" msprop:Generator_ColumnPropNameInTable="InsidiousColumn" msprop:Generator_ColumnPropNameInRow="Insidious" msprop:Generator_ColumnVarNameInTable="columnInsidious">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
